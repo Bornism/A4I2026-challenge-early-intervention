@@ -281,13 +281,13 @@ Antigravity is Google's agentic coding environment, already available in two for
 
 1. In the Google Cloud console, search for **Colab Enterprise** and open it.
 2. **You will be prompted to enable required APIs. Accept them.** When the Colab Enterprise home page loads, it often displays a *second* **Enable APIs** banner at the top. Click that too. Seeing two prompts on a fresh project is expected.
-3. Go to **My Notebooks** -> **Import** -> source **URL**, and paste this raw notebook URL:
+3. Go to **My Notebooks** -> **Import** -> set the source to **Cloud Storage**, and paste this path:
 
    ```text
-   https://raw.githubusercontent.com/Bornism/A4I2026-challenge-early-intervention/main/notebooks/c_ei_01_load_explore.ipynb
+   class-demo/a4i-2026/notebooks/challenge-early-intervention/c_ei_01_load_explore.ipynb
    ```
 
-   *(If your team modifies the notebook later, get your own copy's raw URL by opening the file on GitHub and clicking **Raw**.)*
+   *(If the Cloud Storage option is missing or rejects the path, open https://storage.googleapis.com/class-demo/a4i-2026/notebooks/challenge-early-intervention/c_ei_01_load_explore.ipynb in a browser tab to download the notebook, then use **Import -> Upload**. The same file is in this repo at `notebooks/c_ei_01_load_explore.ipynb`.)*
 4. Click **Import**, open the notebook, set `STATE` (`MS`, `AL`, `GA`, `TX`, `CA`, or `NY`) in the first code cell, and run the cells top to bottom. Section 1b automatically enables the Reservation API if needed and sets up the `a4i-graph` Enterprise reservation, Section 2 proves why flat waitlist sorting misses coordinator fax bottlenecks, Sections 4 and 5 expose the ACS zero-column and NSCH 6x grain traps, and Section 12 runs 28 foreign-key and graph integrity checks.
 
 **Headless CLI Fallback (`scripts/load.sh`):**
